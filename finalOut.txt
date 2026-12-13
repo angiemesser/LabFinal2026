@@ -1,0 +1,3 @@
+Provide the location of the csv file to be processed (registration.csv): registration.csv
+Provide a location for output (output.txt): output.txt
+The output file can be found at: output.txt
